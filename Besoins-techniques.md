@@ -22,4 +22,4 @@ Pour les choix de mes technologies, elle se retrouve dans la page <a href='https
 
 ![Unity logo](https://developer.nvidia.com/sites/default/files/akamai/gamedev/Unity.png)
 
-Pour la réalisation des jeux que je compte réaliser, j'ai choisi de travailler avec <a href='https://unity.com/fr'>Unity</a>. C'est un moteur graphique qui existe depuis plus de 10 ans maintenant et qui est connu pour être facile à prendre en main. Il est basé sur le langage C# et possède sa propre librairie afin de mettre faire fonctionner les jeux.
+Pour la réalisation des jeux que je compte réaliser, j'ai choisi de travailler avec <a href='https://unity.com/fr'>Unity</a>. C'est un moteur graphique qui existe depuis plus de 10 ans maintenant et qui est connu pour être facile à prendre en main. Il est basé sur le langage C# et possède sa propre librairie afin de faire fonctionner les programmes produits avec.

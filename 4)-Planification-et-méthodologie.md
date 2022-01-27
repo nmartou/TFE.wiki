@@ -41,7 +41,9 @@ Le principale est de réaliser un maximum de tâche par semaine afin des les acc
 > 19 avril : Etat d'avancement Stage + TFE + Dépôt document
 
 ## Semaine 13 et 14 (2 au 15 mai) : 
-- [Semaine en plus pour les retard]
+- US 10 - Inscription
+- US 11 - Connexion
+- US 12 - Déconnexion
 
 ## Semaine 15 et 16 (16 au 29 mai) : 
 - Mise en production

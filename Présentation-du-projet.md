@@ -1,0 +1,16 @@
+# Présentation
+
+Dans le cadre de mon TFE de 3ème année de bachelier à l'Ephec en Technologies de l'informatique, j'ai dû trouver un sujet de réalisation d'un projet afin de mettre en avant mes connaissances durement acquise durant ces 3 années d'étude.
+
+# Le projet
+
+J'ai contacté une connaissance afin de me proposer un sujet et devenir le client de ce projet. Celui-ci a accepté et m'a proposé que je réalise son site web professionnel. Il est scénariste de bande dessinée en Belgique. Il possède déjà un site afin de mettre en lumière ses projets mais il n'est plus très actuel et trop statique. Le site que je vais réaliser ne seras pas seulement un site vitrine mais il permettra aux utilisateurs de voir les créations de l'auteur de manière ludique à travers des jeux, des quiz et un musé virtuel. 
+
+# Le client
+
+M. François Maingoval est un artiste-peintre et scénariste de bande dessinée. Il travaille avec des maisons d’éditions (entre autres Dupuis) et des dessinateurs (M. Rémi Torregrossa, M. Vincent Dutreuil, et d’autres). Il est connu pour la bande dessinée Ada Enigma ou encore la reprise de la série Alix. Il nourrit cette passion pour la bande dessinée en complément d’une activité professionnelle dans un autre secteur.
+
+# Difficulté technique
+
+# Intérêt
+

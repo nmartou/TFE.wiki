@@ -2,15 +2,15 @@ La méthode de travail que je souhaite utiliser est de travailler les weekend et
 
 Le principale est de réaliser un maximum de tâche par semaine afin des les accomplir toutes.
 
-Semaine 1 et 2 (7 au 20 février) : 
+## Semaine 1 et 2 (7 au 20 février) : 
 - Mise en place du projet
 - US 1 - Outil de quiz
 
-Semaine 3 et 4 (21 février au 6 mars) : 
+## Semaine 3 et 4 (21 février au 6 mars) : 
 - Premier Jeu
 - US 3 - Section jeu
 
-Semaine 5 et 6 (7 au 20 mars) : 
+## Semaine 5 et 6 (7 au 20 mars) : 
 - Amélioration du rendu du site ainsi que sa structure
 - US 4 - Intégration de jeu web
 - US 5 - Score de jeu personnel
@@ -18,27 +18,27 @@ Semaine 5 et 6 (7 au 20 mars) :
 
 > 15 mars : Etat d'avancement Stage + TFE
 
-Semaine 7 et 8 (21 mars au 3 avril) : 
+## Semaine 7 et 8 (21 mars au 3 avril) : 
 - US 2 - Quiz journalier
 - US 7 - Musé
 
-Semaine 9 et 10 (4 au 17 avril) : 
+## Semaine 9 et 10 (4 au 17 avril) : 
 - US 8 - Informations sur l'auteur
 - US 9 - Droit à l'oubli
 - Rédaction document pour 19 avril
 
-Semaine 11 et 12 (18 avril au 1er mai) : 
+## Semaine 11 et 12 (18 avril au 1er mai) : 
 - Rédaction document
 - Deuxième jeu
 
 > 19 avril : Etat d'avancement Stage + TFE + Dépôt document
 
-Semaine 13 et 14 (2 au 15 mai) : 
+## Semaine 13 et 14 (2 au 15 mai) : 
 - [Semaine en plus pour les retard]
 
-Semaine 15 et 16 (16 au 29 mai) : 
+## Semaine 15 et 16 (16 au 29 mai) : 
 - Mise en production
 - Rédaction du TFE
 
-Semaine 17 et 18 (30 mai au 7 juin) : 
+## Semaine 17 et 18 (30 mai au 7 juin) : 
 - Rédaction du TFE

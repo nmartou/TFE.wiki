@@ -1,6 +1,11 @@
-La méthode de travail que je souhaite utiliser est de travailler les weekend et que toutes les 2 semaines je présente à mon client les résultats obtenu de ces sprints.
+Le projet est prévu sur une période de 3 mois (début février à fin mai 2022). Toutes les deux semaines, un rendu de l’avancement du travail au client est prévu afin qu’il puisse donner son avis et, si nécessaire demander de modifier certains aspects. Le moyen de communication entre client et prestataire s’effectuera en ligne (type Microsoft Teams, Zoom, …) ou via une entrevue en présentiel. <br>
 
-Le principale est de réaliser un maximum de tâche par semaine afin des les accomplir toutes.
+M. Martou suivra une partie de la méthodologie dite « Scrum ». Il décidera au début de chaque sprint les objectifs de la période suivante et adaptera le projet en fonction de l’état d’avancement à chaque fin de sprint.<br>
+
+L’étudiant, en stage durant toute la semaine, travaillera sur le projet les soirs et le weekend.
+
+
+Le principale est de réaliser un maximum de tâche par semaine afin des les accomplir toutes à la fin de l'échéancier.
 
 ## Semaine 1 et 2 (7 au 20 février) : 
 - Mise en place du projet

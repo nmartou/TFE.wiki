@@ -26,8 +26,12 @@ Le principale est de réaliser un maximum de tâche par semaine afin des les acc
 > 15 mars : Etat d'avancement Stage + TFE
 
 ## Semaine 7 et 8 (21 mars au 3 avril) : 
-- US 2 - Quiz journalier
-- US 7 - Musé
+- US 2 - Quiz journalier (Reporté)
+- US 7 - Musé (Reporté)
+
+- US 10 - Inscription
+- US 11 - Connexion
+- US 12 - Déconnexion
 
 ## Semaine 9 et 10 (4 au 17 avril) : 
 - US 8 - Informations sur l'auteur

@@ -2,9 +2,84 @@
 > Tutoriel pour installer un site React sur un environnement Node.js <br>
 <a href="https://www.section.io/engineering-education/how-to-setup-nodejs-express-for-react/">Site web</a>
 
+> Article sur le localStorage de React DOM <br>
+<a href="https://www.robinwieruch.de/local-storage-react/">Site web</a> Consulté le 07/06/2022
+
+> Aide sur le margin du tableau <br>
+<a href="https://stackoverflow.com/questions/10690299/how-to-add-a-margin-to-a-table-row-tr">Site web</a> Consulté le 07/06/2022
+
+> Aide sur la localisation sur un site <br>
+<a href="https://stackoverflow.com/questions/42253277/react-router-v4-how-to-get-current-route">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
 # Backend
 > Tutoriel de mise en place d'un Login sur un environement express avec Bcrypt <br>
 <a href="https://blog.logrocket.com/crafting-authentication-schemes-with-prisma-in-express/">Site web</a> Consulté le 02/04/2022
 
 > Installation et mise en place de Argon 2 (hashage) <br>
 <a href="https://www.npmjs.com/package/argon2">Site web</a> Consulté le 02/04/2022
+
+> Tutoriel de création, et connexion de l'utilisateur sous Prisma et avec Express et les JWT <br>
+<a href="https://dev.to/mihaiandrei97/jwt-authentication-using-prisma-and-express-37nk">Site web</a> Consulté le 07/06/2022
+
+> Exemple de login sous Prisma et avec Express et les JWT <br>
+<a href="https://www.bezkoder.com/react-login-example-jwt-hooks/">Site web</a> Consulté le 07/06/2022
+
+> Documentation de Prisma <br>
+<a href="https://www.prisma.io/docs/">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022

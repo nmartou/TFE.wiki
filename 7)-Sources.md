@@ -11,14 +11,14 @@
 > Aide sur la localisation sur un site <br>
 <a href="https://stackoverflow.com/questions/42253277/react-router-v4-how-to-get-current-route">Site web</a> Consulté le 07/06/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour l'url avec spécifique ID <br>
+<a href="https://stackoverflow.com/questions/63214924/how-to-return-a-page-by-id-with-react-routing">Site web</a> Consulté le 08/06/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide sur la redirection des url non-valide <br>
+<a href="https://stackoverflow.com/questions/53375220/how-to-redirect-to-home-page-if-url-is-invalid">Site web</a> Consulté le 08/06/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide sur l'état de connexion en fonction de l'url <br>
+<a href="https://stackoverflow.com/questions/63101877/hide-components-in-app-js-when-a-user-is-not-logged-in-react">Site web</a> Consulté le 08/06/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

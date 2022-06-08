@@ -21,7 +21,7 @@
 <a href="https://stackoverflow.com/questions/63101877/hide-components-in-app-js-when-a-user-is-not-logged-in-react">Site web</a> Consulté le 08/06/2022
 
 > Aide CSS sur le centrage vertical des éléments de la DOM <br>
-<a href="https://stackoverflow.com/questions/12415661/using-marginauto-to-vertically-align-a-div">Site web</a> Consulté le 07/06/2022
+<a href="https://stackoverflow.com/questions/12415661/using-marginauto-to-vertically-align-a-div">Site web</a> Consulté le 08/06/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

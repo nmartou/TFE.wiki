@@ -23,11 +23,11 @@
 > Aide CSS sur le centrage vertical des éléments de la DOM <br>
 <a href="https://stackoverflow.com/questions/12415661/using-marginauto-to-vertically-align-a-div">Site web</a> Consulté le 08/06/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide CSS sur l'ajout de class à un élément de la DOM <br>
+<a href="https://bobbyhadz.com/blog/react-add-class-to-body-element">Site web</a> Consulté le 10/06/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> CSS : Transition <br>
+<a href="https://css-tricks.com/controlling-css-animations-transitions-javascript/">Site web</a> Consulté le 10/06/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

@@ -16,3 +16,6 @@ Mme Vroman à l'air satisfaite de l'état d'avancement et souhaite que le rythme
 
 ## 25 Mars
 Rencontre annulé par Nicolas car l'avancement depuis la semaine précédente n'as pas été suffisamment intéressante que pour montrer quelque chose. Reporté pour après les vacances du client (après 18 avril).
+
+## 10 Juin
+Réunion s'est bien passé, le client est content. Prochainement livraison d'image et contenu + location de serveur. Client plus là le 1er juillet jusqu'au 15 août. Doit avancer pour faire une réunion fin juin.

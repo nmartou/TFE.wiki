@@ -82,11 +82,20 @@
 <a href="">Site web</a> Consulté le 07/06/2022
 
 >  <br>
-<a href="https://barbagroup.github.io/essential_skills_RRC/git/branching/#:~:text=To%20do%20a%20merge%20(locally,you%20want%20to%20merge%20FROM.&text=Because%20the%20history%20of%20master,%22fast%2Dforward%22%20merge.">Site web</a> Consulté le 07/06/2022
+<a href="">Site web</a> Consulté le 07/06/2022
 
 # Autre
 > Tutoriel pour mettre une application React sur un serveur Apache <br>
 <a href="https://gist.github.com/ywwwtseng/63c36ccb58a25a09f7096bbb602ac1de">Site web</a> Consulté le 29/07/2022
 
 > Information sur le merging de branche Git <br>
-<a href="https://barbagroup.github.io/essential_skills_RRC/git/branching/#:~:text=To%20do%20a%20merge%20(locally,you%20want%20to%20merge%20FROM.&text=Because%20the%20history%20of%20master,%22fast%2Dforward%22%20merge.">Site web</a> Consulté le 29/07/2022
+<a href="https://barbagroup.github.io/essential_skills_RRC/git/branching/#:~:text=To%20do%20a%20merge%20(locally,you%20want%20to%20merge%20FROM.&text=Because%20the%20history%20of%20master,%22fast%2Dforward%22%20merge">Site web</a> Consulté le 29/07/2022
+
+> Tutoriel pour installer le framework Nodejs sur la l'hébergeur web LWS <br>
+<a href="https://aide.lws.fr/base/cPanel/Fonctions-supplementaires/Comment-utiliser-une-application-Nodejs-sur-un-hebergement-cPanel">Site web</a> Consulté le 29/07/2022
+
+> Page wikipédia de François Maingoval <br>
+<a href="https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Maingoval">Site web</a> Consulté le 29/07/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022

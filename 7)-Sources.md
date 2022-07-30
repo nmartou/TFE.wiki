@@ -29,14 +29,14 @@
 > CSS : Transition <br>
 <a href="https://css-tricks.com/controlling-css-animations-transitions-javascript/">Site web</a> Consulté le 10/06/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Site proposant différentes palettes de couleurs <br>
+<a href="https://color.adobe.com/fr/explore">Site web</a> Consulté le 30/07/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Site du jeu vidéo Sea of thieves <br>
+<a href="https://www.seaofthieves.com/fr">Site web</a> Consulté le 30/07/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide à propos du responsive <br>
+<a href="https://stackoverflow.com/questions/71652940/css-responsive-layout-help-div-not-staying-on-the-same-line">Site web</a> Consulté le 30/07/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

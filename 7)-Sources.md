@@ -44,8 +44,8 @@
 > Aide sur le dégradé en CSS <br>
 <a href="https://stackoverflow.com/questions/2869212/css3-gradient-background-set-on-body-doesnt-stretch-but-instead-repeats">Site web</a> Consulté le 01/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide sur la position du pied de page <br>
+<a href="https://stackoverflow.com/questions/643879/css-to-make-html-page-footer-stay-at-bottom-of-the-page-with-a-minimum-height-b">Site web</a> Consulté le 01/08/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

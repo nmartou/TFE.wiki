@@ -47,11 +47,11 @@
 > Aide sur la position du pied de page <br>
 <a href="https://stackoverflow.com/questions/643879/css-to-make-html-page-footer-stay-at-bottom-of-the-page-with-a-minimum-height-b">Site web</a> Consulté le 01/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide CSS pour mettre en sousligné <br>
+<a href="https://developer.mozilla.org/fr/docs/Web/CSS/text-decoration">Site web</a> Consulté le 01/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour une ligne verticale en CSS <br>
+<a href="https://www.w3schools.com/howto/howto_css_vertical_line.asp">Site web</a> Consulté le 01/08/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

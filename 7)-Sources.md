@@ -38,6 +38,18 @@
 > Aide à propos du responsive <br>
 <a href="https://stackoverflow.com/questions/71652940/css-responsive-layout-help-div-not-staying-on-the-same-line">Site web</a> Consulté le 30/07/2022
 
+> Documentation sur le dégradé en CSS <br>
+<a href="https://developer.mozilla.org/fr/docs/Web/CSS/CSS_Images/Using_CSS_gradients">Site web</a> Consulté le 01/08/2022
+
+> Aide sur le dégradé en CSS <br>
+<a href="https://stackoverflow.com/questions/2869212/css3-gradient-background-set-on-body-doesnt-stretch-but-instead-repeats">Site web</a> Consulté le 01/08/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022
 

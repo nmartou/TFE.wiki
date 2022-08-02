@@ -53,6 +53,21 @@
 > Aide pour une ligne verticale en CSS <br>
 <a href="https://www.w3schools.com/howto/howto_css_vertical_line.asp">Site web</a> Consulté le 01/08/2022
 
+> Aide pour la mise en place d'une pop-up <br>
+<a href="https://getbootstrap.com/docs/5.0/components/modal/">Site web</a> Consulté le 02/08/2022
+
+> Aide pour la mise en place d'une pop-up <br>
+<a href="https://www.jotform.com/fr/help/comment-ajouter-un-modal-pop-up-sur-votre-formulaire/">Site web</a> Consulté le 02/08/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
+>  <br>
+<a href="">Site web</a> Consulté le 07/06/2022
+
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022
 
@@ -72,8 +87,8 @@
 > Documentation de Prisma <br>
 <a href="https://www.prisma.io/docs/">Site web</a> Consulté le 07/06/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide sur une requête avec Prisma <br>
+<a href="https://stackoverflow.com/questions/65998680/prisma-findunique-where-takes-only-one-unique-argument">Site web</a> Consulté le 02/08/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

@@ -65,11 +65,11 @@
 > Aide pour le timer <br>
 <a href="https://www.w3schools.com/jsref/met_win_setinterval.asp">Site web</a> Consulté le 03/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Tutoriel sur un timer en React <br>
+<a href="https://upmostly.com/tutorials/settimeout-in-react-components-using-hooks">Site web</a> Consulté le 03/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour le timer <br>
+<a href="https://stackoverflow.com/questions/40885923/countdown-timer-in-react">Site web</a> Consulté le 03/04/2022
 
 # Backend
 > Tutoriel de mise en place d'un Login sur un environement express avec Bcrypt <br>

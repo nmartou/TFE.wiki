@@ -59,11 +59,11 @@
 > Aide pour la mise en place d'une pop-up <br>
 <a href="https://www.jotform.com/fr/help/comment-ajouter-un-modal-pop-up-sur-votre-formulaire/">Site web</a> Consulté le 02/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour le timer <br>
+<a href="https://stackoverflow.com/questions/41350392/why-i-can-not-clearinterval-in-the-following-example">Site web</a> Consulté le 03/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour le timer <br>
+<a href="https://www.w3schools.com/jsref/met_win_setinterval.asp">Site web</a> Consulté le 03/08/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

@@ -90,8 +90,8 @@
 > Aide sur une requête avec Prisma <br>
 <a href="https://stackoverflow.com/questions/65998680/prisma-findunique-where-takes-only-one-unique-argument">Site web</a> Consulté le 02/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide sur les requêtes Update et le nombre de conditions que l'on peut inscrire dans une requête <br>
+<a href="https://github.com/prisma/prisma/discussions/4185">Site web</a> Consulté le 05/08/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

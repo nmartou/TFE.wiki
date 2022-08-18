@@ -71,6 +71,7 @@
 > Aide pour le timer <br>
 <a href="https://stackoverflow.com/questions/40885923/countdown-timer-in-react">Site web</a> Consulté le 03/04/2022
 
+
 # Backend
 > Tutoriel de mise en place d'un Login sur un environement express avec Bcrypt <br>
 <a href="https://blog.logrocket.com/crafting-authentication-schemes-with-prisma-in-express/">Site web</a> Consulté le 02/04/2022
@@ -93,8 +94,8 @@
 > Aide sur les requêtes Update et le nombre de conditions que l'on peut inscrire dans une requête <br>
 <a href="https://github.com/prisma/prisma/discussions/4185">Site web</a> Consulté le 05/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour la configuration du fichier initial de Node.js pour le déploiement <br>
+<a href="https://stackoverflow.com/questions/55102453/how-to-use-react-route-on-heroku">Site web</a> Consulté le 18/08/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022

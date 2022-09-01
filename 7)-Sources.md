@@ -106,11 +106,9 @@
 > Aide pour une requête sur plusieurs table <br>
 <a href="https://github.com/prisma/prisma/discussions/4136">Site web</a> Consulté le 01/09/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour l'ajout d'image disponible sur un chemin de l'api <br>
+<a href="https://www.tutorialsteacher.com/nodejs/serving-static-files-in-nodejs">Site web</a> Consulté le 01/09/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
 
 # Autre
 > Tutoriel pour mettre une application React sur un serveur Apache <br>
@@ -124,6 +122,3 @@
 
 > Page wikipédia de François Maingoval <br>
 <a href="https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Maingoval">Site web</a> Consulté le 29/07/2022
-
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022

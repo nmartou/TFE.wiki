@@ -97,14 +97,14 @@
 > Aide pour la configuration du fichier initial de Node.js pour le déploiement <br>
 <a href="https://stackoverflow.com/questions/55102453/how-to-use-react-route-on-heroku">Site web</a> Consulté le 18/08/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour l'upload de fichier <br>
+<a href="https://www.positronx.io/react-file-upload-tutorial-with-node-express-and-multer/">Site web</a> Consulté le 01/09/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour l'upload de fichier <br>
+<a href="https://stackoverflow.com/questions/68253896/is-it-possible-to-upload-image-to-assets-folder-inside-frontend-using-multer">Site web</a> Consulté le 01/09/2022
 
->  <br>
-<a href="">Site web</a> Consulté le 07/06/2022
+> Aide pour une requête sur plusieurs table <br>
+<a href="https://github.com/prisma/prisma/discussions/4136">Site web</a> Consulté le 01/09/2022
 
 >  <br>
 <a href="">Site web</a> Consulté le 07/06/2022
